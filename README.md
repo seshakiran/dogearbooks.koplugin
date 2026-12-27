@@ -1,3 +1,5 @@
+[Current release notes and update guidance](RELEASE_NOTES.md)
+
 # DogEarBooks for KOReader
 
 Decorative bookmarks for KOReader: choose a charm, ribbon, or corner image, then use KOReader’s normal page bookmarks. This fork packages **DogEarBooks 1.6** with browsable source code and installation instructions, including the confirmed PageScribe combination on a **Viwoods AiPaper Mini**.
